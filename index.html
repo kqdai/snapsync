@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SnapSync – Chính sách quyền riêng tư / Privacy Policy</title>
 <style>
 :root{color-scheme:light dark;--bg:#fff;--fg:#17202e;--ac:#1f6feb;--ln:#d5deea}
@@ -8,11 +8,87 @@ body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.65 system-ui,sans
 main{max-width:40rem;margin:auto;padding:2.5rem 1.25rem}
 h1{font-size:1.9rem;line-height:1.25;margin:0 0 .5rem;border-left:.3rem solid var(--ac);padding-left:.8rem}
 h2{font-size:1.15rem;margin:2rem 0 .5rem}a{color:var(--ac);overflow-wrap:anywhere}
-code{overflow-wrap:anywhere}li{margin:.35rem 0}article+article,section{border-top:1px solid var(--ln);margin-top:3rem;padding-top:2rem}
+code{overflow-wrap:anywhere}li{margin:.35rem 0}section{border-top:1px solid var(--ln);margin-top:3rem;padding-top:2rem}
+nav{display:flex;gap:1rem;flex-wrap:wrap;align-items:center;margin-bottom:2rem}
+nav .sw{margin-left:auto;display:flex}
+nav button{font:inherit;cursor:pointer;background:none;color:var(--fg);border:1px solid var(--ac);padding:.25rem .9rem}
+nav button:first-child{border-radius:.5rem 0 0 .5rem}nav button:last-child{border-radius:0 .5rem .5rem 0;border-left:0}
+nav button[aria-pressed=true]{background:var(--ac);color:var(--bg);font-weight:600}
+[hidden]{display:none}
 </style></head><body><main>
-<p><a href="#vi">Tiếng Việt</a> | <a href="#en">English</a> | <a href="#huong-dan-smb">Hướng dẫn SMB</a></p>
-<article id="vi"><h1>Chính sách quyền riêng tư của SnapSync</h1><p>Cập nhật: 26/12/2026</p><h2>Tóm tắt</h2><p>SnapSync chép file từ máy tính sang điện thoại qua cáp USB hoặc Wi-Fi/LAN, và gửi file từ điện thoại lên máy tính qua Wi-Fi khi bạn yêu cầu. Nhà phát triển <b>không thu thập, không nhận và không bán</b> dữ liệu của bạn. App không cần tài khoản SnapSync, không có quảng cáo, không dùng công cụ phân tích hay theo dõi.</p><h2>Dữ liệu app xử lý trên thiết bị</h2><ul><li>File và thư mục bạn chọn đồng bộ, cùng tên, đường dẫn, kích thước và thời gian sửa đổi của chúng.</li><li>Cấu hình dự án: tên dự án, thư mục đích, mẫu loại trừ, địa chỉ máy tính, tên thư mục chia sẻ, tài khoản, domain.</li><li>Mật khẩu SMB, được mã hoá bằng khoá trong Android Keystore.</li></ul><h2>Truyền dữ liệu qua mạng</h2><ul><li><b>Qua cáp (USB tethering):</b> điện thoại mở một máy chủ tạm, trình duyệt trên máy tính gửi file vào, có mã PIN bảo vệ. Kết nối dùng HTTP, không mã hoá.</li><li><b>Qua Wi-Fi (SMB):</b> app đăng nhập vào máy tính bạn chỉ định để đọc file, và ghi file khi bạn chọn gửi lên PC. Việc mã hoá đường truyền phụ thuộc cấu hình SMB, nên hãy dùng mạng bạn tin cậy.</li><li>Dữ liệu không đi qua máy chủ của nhà phát triển. Nếu bạn bấm chia sẻ link đồng bộ (có chứa PIN), link được gửi qua ứng dụng do bạn chọn.</li></ul><h2>Quyền app sử dụng</h2><ul><li><b>Internet (INTERNET):</b> kết nối giữa điện thoại và máy tính.</li><li><b>Truy cập tất cả file (MANAGE_EXTERNAL_STORAGE):</b> tuỳ chọn, chỉ để ghi file nhanh hơn vào thư mục đích. Bạn có thể tắt trong Cài đặt.</li><li><b>Chọn thư mục:</b> app được đọc và ghi trong thư mục bạn chọn.</li></ul><h2>Lưu trữ, sao lưu và xoá</h2><ul><li>Dữ liệu nằm trên thiết bị của bạn. Nếu bật sao lưu Android, hệ điều hành có thể sao lưu cấu hình app vào tài khoản Google của bạn theo chính sách của Google.</li><li>Xoá một dự án sẽ xoá cấu hình của dự án đó. Gỡ app hoặc xoá dữ liệu app sẽ xoá dữ liệu trong app trên máy. File đã chép vẫn được giữ cho đến khi bạn tự xoá.</li></ul><h2>Trẻ em và thay đổi chính sách</h2><ul><li>App không nhắm đến trẻ em và không thu thập dữ liệu của trẻ em.</li><li>Khi chính sách thay đổi, trang này và ngày cập nhật sẽ được sửa.</li></ul><h2>Liên hệ</h2><p>Email: <a href="mailto:khongquocdai@gmail.com">khongquocdai@gmail.com</a></p></article>
+<nav><a id="to-privacy" href="#en">Privacy Policy</a><a id="to-guide" href="#smb-guide">SMB guide</a>
+<span class="sw"><button type="button" data-set="vi" aria-pressed="false">VIE</button><button type="button" data-set="en" aria-pressed="true">ENG</button></span></nav>
+<div data-lang="en" lang="en">
 <article id="en" lang="en"><h1>SnapSync Privacy Policy</h1><p>Last updated: December 26, 2026</p><h2>Summary</h2><p>SnapSync copies files from your computer to your phone over USB or Wi-Fi/LAN, and sends files back to your computer over Wi-Fi when you ask. The developer <b>does not collect, receive or sell</b> your data. There is no SnapSync account, no ads and no analytics or tracking.</p><h2>Data processed on your device</h2><ul><li>The files and folders you sync, with their names, paths, sizes and modification times.</li><li>Project settings: project name, destination folder, exclusion patterns, computer address, share name, user name and domain.</li><li>The SMB password, encrypted with a key held in Android Keystore.</li></ul><h2>Network transfers</h2><ul><li><b>USB tethering:</b> the phone runs a temporary PIN-protected server that receives files from your computer’s browser. It uses unencrypted HTTP.</li><li><b>Wi-Fi (SMB):</b> the app signs in to the computer you specify, to read files and, when you choose to send, write them. Transport encryption depends on its SMB configuration, so use a network you trust.</li><li>No data passes through developer servers. If you share the sync link (which contains the PIN), it goes through the app you choose.</li></ul><h2>Permissions</h2><ul><li><b>INTERNET:</b> connects your phone and computer.</li><li><b>MANAGE_EXTERNAL_STORAGE:</b> optional, used only to write files faster to your destination folder. You can turn it off in Settings.</li><li><b>Folder selection:</b> read and write access to the folder you choose.</li></ul><h2>Storage, backup and deletion</h2><ul><li>Data stays on your device. If Android backup is on, the system may back up app settings to your Google account under Google’s policies.</li><li>Deleting a project removes its settings. Uninstalling or clearing app data removes the app’s data on the device. Copied files remain until you delete them.</li></ul><h2>Children and changes</h2><ul><li>The app is not directed at children and collects no data from them.</li><li>Changes will be posted on this page with a new date.</li></ul><h2>Contact</h2><p>Email: <a href="mailto:khongquocdai@gmail.com">khongquocdai@gmail.com</a></p></article>
+<section id="smb-guide"><h1>Wi-Fi (SMB) connection guide</h1>
+<p>Do this on a Windows 10 or 11 computer. The phone and computer must be on the same Wi-Fi/LAN.</p>
+<h2>1. Find the computer’s IP and name</h2>
+<ol><li>Press <b>Windows + R</b>, type <code>cmd</code>, press <b>Enter</b>.</li>
+<li>Type <code>ipconfig</code> and press Enter.</li>
+<li>Find <b>Wireless LAN adapter Wi-Fi</b> (on a wired network, <b>Ethernet adapter</b>). Note the <b>IPv4 Address</b>, for example <code>192.168.1.10</code>. Do not use the Default Gateway.</li>
+<li>Type <code>hostname</code> and press Enter. The line shown is the computer name, for example <code>DESKTOP-AB12CD</code>.</li>
+<li>In the app, enter both in <b>PC IP / computer name</b>, separated by a comma: <code>192.168.1.10,DESKTOP-AB12CD</code></li></ol>
+<p>The IP can change after the router restarts. If you cannot connect, check it again. Some networks do not resolve computer names, so the IP is more reliable.</p>
+<h2>2. Share the folder and get the Share name</h2>
+<ol><li>In File Explorer, right-click the folder to copy, for example <code>D:\Project</code>.</li>
+<li>Choose <b>Properties</b> (on Windows 11 you may need <b>Show more options</b> first).</li>
+<li>Open the <b>Sharing</b> tab and click <b>Advanced Sharing</b>.</li>
+<li>Tick <b>Share this folder</b>. The <b>Share name</b> box is the name to enter, for example <code>Project</code>.</li>
+<li>Click <b>Permissions</b>, click <b>Add</b>, type your Windows account name, click OK, then tick <b>Read</b>. If <b>Everyone</b> is listed and you do not need it, select it and click <b>Remove</b>.</li>
+<li>Click <b>OK</b> to close the windows.</li></ol>
+<p>In <b>Share name</b> enter only <code>Project</code>, not <code>D:\Project</code> or <code>\\192.168.1.10\Project</code>.</p>
+<h2>3. Subfolder</h2>
+<p>This is the path inside the shared folder. For example, if <code>D:\Project</code> is shared as <code>Project</code>:</p>
+<ul><li>To copy everything: <b>leave it empty</b>.</li>
+<li>To copy <code>D:\Project\Drawings</code>: enter <code>Drawings</code></li>
+<li>To copy <code>D:\Project\Drawings\Rev01</code>: enter <code>Drawings\Rev01</code></li></ul>
+<p>Tip: open the folder, click the address bar, copy the path and remove the leading <code>D:\Project\</code>.</p>
+<h2>4. Account, password, domain</h2>
+<ul><li><b>Windows account:</b> type <code>whoami</code> in cmd. The result looks like <code>pcname\name</code>; enter only <code>name</code>. For a Microsoft account, see <a href="#login-error">Sign-in errors</a>.</li>
+<li><b>Password:</b> your sign-in password, not the PIN.</li>
+<li><b>Domain:</b> leave empty on a personal PC. For a work PC, ask IT.</li></ul>
+<h2 id="company-share">Company shared drive (server)</h2>
+<p>If the files are on a network drive such as <code>Z:</code>, you need the <b>server’s</b> address, not your computer’s IP.</p>
+<ol><li>Press <b>Windows + R</b>, type <code>cmd</code>, press Enter. Use a normal cmd window, <b>not</b> Run as administrator, which may not see network drives.</li>
+<li>Type <code>net use</code> and press Enter. Example result:<br><code>OK&nbsp; Z:&nbsp; \\FILESERVER\Data\Project</code></li>
+<li>Split the <b>Remote</b> path: <code>FILESERVER</code> is the server name, <code>Data</code> is the share name, <code>Project</code> is part of the subfolder.</li>
+<li>Find the IP with <code>ping -4 FILESERVER</code>. The number in square brackets, for example <code>[10.0.0.5]</code>, is the IP. It is usable even if ping says <i>Request timed out</i>. You can also try <code>nslookup FILESERVER</code>. If the Remote column already shows an IP, use it.</li></ol>
+<p>To copy <code>Z:\Drawings\Rev01</code>, enter:</p>
+<ul><li><b>PC IP / computer name:</b> <code>10.0.0.5,FILESERVER</code></li>
+<li><b>Share name:</b> <code>Data</code></li>
+<li><b>Subfolder:</b> <code>Project\Drawings\Rev01</code></li>
+<li><b>Account and Domain:</b> type <code>whoami</code>. If it shows <code>company\sam</code>, the Domain is <code>company</code> and the account is <code>sam</code>. The password is your work computer password.</li></ul>
+<p><b>net use shows nothing:</b> open the shared folder in File Explorer and click the address bar to see a path like <code>\\server\share</code>.</p>
+<p><b>DFS paths</b> (like <code>\\company.local\...</code>): the app may not be able to connect. Right-click the folder, choose Properties and open the <b>DFS</b> tab to find the real server, or ask IT.</p>
+<p><b>Note:</b> the phone must be able to reach the company’s internal network (guest Wi-Fi usually cannot). Ask IT before copying company documents to a personal phone.</p>
+<h2 id="login-error">STATUS_LOGON_FAILURE (sign-in failed)</h2>
+<p>This is usually a wrong account, password or domain.</p>
+<p><b>Reading whoami:</b> in <code>dai\khong</code>, <code>dai</code> is the computer name and <code>khong</code> is the account. On a personal PC enter only <code>khong</code> as the account and leave Domain empty.</p>
+<h3>Microsoft account</h3>
+<ul><li><b>Windows account:</b> the full Microsoft email.</li>
+<li><b>Password:</b> the password of that email, not the PIN.</li>
+<li><b>Domain:</b> leave empty. Tap <b>Save profile</b> and sync again.</li></ul>
+<p>If the password is correct but it still fails (often when the PC only signs in with a PIN):</p>
+<ol><li>Go to <b>Settings &gt; Accounts &gt; Sign-in options</b>.</li>
+<li>Turn off the option that allows only <b>Windows Hello</b> sign-in, if it is on.</li>
+<li>Sign out, choose <b>Sign-in options</b> on the sign-in screen, pick the key icon and sign in with your password once.</li>
+<li>Try syncing again.</li></ol>
+<h3>Alternative: a separate account for syncing (personal PC)</h3>
+<ol><li>Open <code>cmd</code> with <b>Run as administrator</b>.</li>
+<li>Type <code>net user snapsync * /add</code>, then enter a password twice (nothing appears as you type).</li>
+<li>Give <code>snapsync</code> <b>Read</b> access to the shared folder, both in <b>Sharing &gt; Advanced Sharing &gt; Permissions</b> and on the <b>Security</b> tab.</li>
+<li>In the app, enter the account <code>snapsync</code> and that password, and leave Domain empty.</li></ol>
+<p>On a work PC, ask IT instead of creating accounts yourself.</p>
+<h2 id="send-to-pc">Sending files from the phone to the PC</h2>
+<p>Besides Read, the account needs <b>Change</b> under Sharing &gt; Permissions and <b>Modify</b> on the Security tab.</p>
+<p>Tap <b>Send to PC (Wi-Fi)</b>, review the list and tap <b>Send</b>. The app does not delete files on the PC. If the two sides differ, the phone’s version is saved with a <code>_phone</code> suffix. Send to the PC before syncing back, so files you edited on the phone are not overwritten.</p>
+<h2>5. If you cannot connect</h2>
+<ul><li>Go to <b>Control Panel &gt; Network and Sharing Center &gt; Change advanced sharing settings</b> and turn on <b>File and printer sharing</b> for the <b>Private</b> network. Check that your current network is set to Private.</li>
+<li>Sign-in or access denied errors: check the password, the Permissions step and the folder’s <b>Security</b> tab.</li>
+<li>Do not use guest Wi-Fi, which usually blocks devices from reaching each other. Turn off VPN on the phone and computer.</li></ul></section>
+</div>
+<div data-lang="vi" lang="vi">
+<article id="vi"><h1>Chính sách quyền riêng tư của SnapSync</h1><p>Cập nhật: 26/12/2026</p><h2>Tóm tắt</h2><p>SnapSync chép file từ máy tính sang điện thoại qua cáp USB hoặc Wi-Fi/LAN, và gửi file từ điện thoại lên máy tính qua Wi-Fi khi bạn yêu cầu. Nhà phát triển <b>không thu thập, không nhận và không bán</b> dữ liệu của bạn. App không cần tài khoản SnapSync, không có quảng cáo, không dùng công cụ phân tích hay theo dõi.</p><h2>Dữ liệu app xử lý trên thiết bị</h2><ul><li>File và thư mục bạn chọn đồng bộ, cùng tên, đường dẫn, kích thước và thời gian sửa đổi của chúng.</li><li>Cấu hình dự án: tên dự án, thư mục đích, mẫu loại trừ, địa chỉ máy tính, tên thư mục chia sẻ, tài khoản, domain.</li><li>Mật khẩu SMB, được mã hoá bằng khoá trong Android Keystore.</li></ul><h2>Truyền dữ liệu qua mạng</h2><ul><li><b>Qua cáp (USB tethering):</b> điện thoại mở một máy chủ tạm, trình duyệt trên máy tính gửi file vào, có mã PIN bảo vệ. Kết nối dùng HTTP, không mã hoá.</li><li><b>Qua Wi-Fi (SMB):</b> app đăng nhập vào máy tính bạn chỉ định để đọc file, và ghi file khi bạn chọn gửi lên PC. Việc mã hoá đường truyền phụ thuộc cấu hình SMB, nên hãy dùng mạng bạn tin cậy.</li><li>Dữ liệu không đi qua máy chủ của nhà phát triển. Nếu bạn bấm chia sẻ link đồng bộ (có chứa PIN), link được gửi qua ứng dụng do bạn chọn.</li></ul><h2>Quyền app sử dụng</h2><ul><li><b>Internet (INTERNET):</b> kết nối giữa điện thoại và máy tính.</li><li><b>Truy cập tất cả file (MANAGE_EXTERNAL_STORAGE):</b> tuỳ chọn, chỉ để ghi file nhanh hơn vào thư mục đích. Bạn có thể tắt trong Cài đặt.</li><li><b>Chọn thư mục:</b> app được đọc và ghi trong thư mục bạn chọn.</li></ul><h2>Lưu trữ, sao lưu và xoá</h2><ul><li>Dữ liệu nằm trên thiết bị của bạn. Nếu bật sao lưu Android, hệ điều hành có thể sao lưu cấu hình app vào tài khoản Google của bạn theo chính sách của Google.</li><li>Xoá một dự án sẽ xoá cấu hình của dự án đó. Gỡ app hoặc xoá dữ liệu app sẽ xoá dữ liệu trong app trên máy. File đã chép vẫn được giữ cho đến khi bạn tự xoá.</li></ul><h2>Trẻ em và thay đổi chính sách</h2><ul><li>App không nhắm đến trẻ em và không thu thập dữ liệu của trẻ em.</li><li>Khi chính sách thay đổi, trang này và ngày cập nhật sẽ được sửa.</li></ul><h2>Liên hệ</h2><p>Email: <a href="mailto:khongquocdai@gmail.com">khongquocdai@gmail.com</a></p></article>
 <section id="huong-dan-smb"><h1>Hướng dẫn kết nối qua Wi-Fi (SMB)</h1>
 <p>Làm trên máy tính Windows 10 hoặc 11. Điện thoại và máy tính phải cùng mạng Wi-Fi/LAN.</p>
 <h2>1. Tìm IP và tên máy tính</h2>
@@ -60,7 +136,7 @@ code{overflow-wrap:anywhere}li{margin:.35rem 0}article+article,section{border-to
 <h3>Nếu dùng tài khoản Microsoft</h3>
 <ul><li><b>Tài khoản Windows:</b> email Microsoft đầy đủ.</li>
 <li><b>Mật khẩu:</b> mật khẩu của email đó, không phải PIN.</li>
-<li><b>Domain:</b> để trống. Bấm <b>Lưu dự án</b> rồi đồng bộ lại.</li></ul>
+<li><b>Domain:</b> để trống. Bấm <b>Lưu cấu hình</b> rồi đồng bộ lại.</li></ul>
 <p>Đúng mật khẩu mà vẫn lỗi (thường do máy chỉ đăng nhập bằng PIN):</p>
 <ol><li>Vào <b>Settings &gt; Accounts &gt; Sign-in options</b>.</li>
 <li>Tắt tuỳ chọn chỉ cho phép đăng nhập bằng <b>Windows Hello</b>, nếu đang bật.</li>
@@ -79,4 +155,34 @@ code{overflow-wrap:anywhere}li{margin:.35rem 0}article+article,section{border-to
 <ul><li>Vào <b>Control Panel &gt; Network and Sharing Center &gt; Change advanced sharing settings</b>, bật <b>File and printer sharing</b> cho mạng <b>Private</b>. Kiểm tra mạng đang dùng được đặt là Private.</li>
 <li>Báo lỗi đăng nhập hoặc bị từ chối: kiểm tra mật khẩu, bước Permissions, và thẻ <b>Security</b> của thư mục.</li>
 <li>Không dùng Wi-Fi khách, vì loại mạng này thường chặn các thiết bị kết nối với nhau. Tắt VPN trên điện thoại và máy tính.</li></ul></section>
-</main></body></html>
+</div>
+</main>
+<script>
+// Mặc định tiếng Anh, nhớ lựa chọn của người xem. Không có JavaScript thì hiện cả hai thứ tiếng.
+const $ = id => document.getElementById(id);
+function setLang(lang) {
+  for (const d of document.querySelectorAll("div[data-lang]")) d.hidden = d.dataset.lang !== lang;
+  for (const b of document.querySelectorAll("button[data-set]")) b.setAttribute("aria-pressed", b.dataset.set === lang);
+  const vi = lang === "vi";
+  document.documentElement.lang = lang;
+  $("to-privacy").textContent = vi ? "Chính sách riêng tư" : "Privacy Policy";
+  $("to-privacy").href = vi ? "#vi" : "#en";
+  $("to-guide").textContent = vi ? "Hướng dẫn SMB" : "SMB guide";
+  $("to-guide").href = vi ? "#huong-dan-smb" : "#smb-guide";
+  try { localStorage.setItem("lang", lang); } catch {}
+}
+function start() {
+  let lang = "en";
+  try { lang = localStorage.getItem("lang") === "vi" ? "vi" : "en"; } catch {}
+  // Link tới một mục cụ thể thì mở đúng thứ tiếng của mục đó.
+  // Riêng #huong-dan-smb là link trong app cho cả hai thứ tiếng, nên theo lựa chọn hiện tại.
+  const id = location.hash.slice(1), target = id && $(id);
+  if (target && id !== "huong-dan-smb") lang = target.closest("div[data-lang]").dataset.lang;
+  setLang(lang);
+  if (target) (id === "huong-dan-smb" && lang === "en" ? $("smb-guide") : target).scrollIntoView();
+}
+for (const b of document.querySelectorAll("button[data-set]")) b.onclick = () => { setLang(b.dataset.set); history.replaceState(null, "", location.pathname + location.search); scrollTo(0, 0); };
+addEventListener("hashchange", start);
+start();
+</script>
+</body></html>
