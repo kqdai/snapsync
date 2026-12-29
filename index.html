@@ -23,10 +23,10 @@ nav button[aria-pressed=true]{background:var(--ac);color:var(--bg);font-weight:6
 <section id="smb-guide"><h1>Wi-Fi (SMB) connection guide</h1>
 <p>Do this on a Windows 10 or 11 computer. The phone and computer must be on the same Wi-Fi/LAN.</p>
 <h2>1. Find the computer’s IP and name</h2>
-<ol><li>Press <b>Windows + R</b>, type <code>cmd</code>, press <b>Enter</b>.</li>
-<li>Type <code>ipconfig</code> and press Enter.</li>
+<ol><li>Press <b>Windows + R</b>, type “<code>cmd</code>”, press <b>Enter</b>.</li>
+<li>Type “<code>ipconfig</code>” and press Enter.</li>
 <li>Find <b>Wireless LAN adapter Wi-Fi</b> (on a wired network, <b>Ethernet adapter</b>). Note the <b>IPv4 Address</b>, for example <code>192.168.1.10</code>. Do not use the Default Gateway.</li>
-<li>Type <code>hostname</code> and press Enter. The line shown is the computer name, for example <code>DESKTOP-AB12CD</code>.</li>
+<li>Type “<code>hostname</code>” and press Enter. The line shown is the computer name, for example <code>DESKTOP-AB12CD</code>.</li>
 <li>In the app, enter both in <b>PC IP / computer name</b>, separated by a comma: <code>192.168.1.10,DESKTOP-AB12CD</code></li></ol>
 <p>The IP can change after the router restarts. If you cannot connect, check it again. Some networks do not resolve computer names, so the IP is more reliable.</p>
 <h2>2. Share the folder and get the Share name</h2>
@@ -44,20 +44,20 @@ nav button[aria-pressed=true]{background:var(--ac);color:var(--bg);font-weight:6
 <li>To copy <code>D:\Project\Drawings\Rev01</code>: enter <code>Drawings\Rev01</code></li></ul>
 <p>Tip: open the folder, click the address bar, copy the path and remove the leading <code>D:\Project\</code>.</p>
 <h2>4. Account, password, domain</h2>
-<ul><li><b>Windows account:</b> type <code>whoami</code> in cmd. The result looks like <code>pcname\name</code>; enter only <code>name</code>. For a Microsoft account, see <a href="#login-error">Sign-in errors</a>.</li>
+<ul><li><b>Windows account:</b> type “<code>whoami</code>” in cmd. The result looks like <code>pcname\name</code>; enter only <code>name</code>. For a Microsoft account, see <a href="#login-error">Sign-in errors</a>.</li>
 <li><b>Password:</b> your sign-in password, not the PIN.</li>
 <li><b>Domain:</b> leave empty on a personal PC. For a work PC, ask IT.</li></ul>
 <h2 id="company-share">Company shared drive (server)</h2>
 <p>If the files are on a network drive such as <code>Z:</code>, you need the <b>server’s</b> address, not your computer’s IP.</p>
-<ol><li>Press <b>Windows + R</b>, type <code>cmd</code>, press Enter. Use a normal cmd window, <b>not</b> Run as administrator, which may not see network drives.</li>
-<li>Type <code>net use</code> and press Enter. Example result:<br><code>OK&nbsp; Z:&nbsp; \\FILESERVER\Data\Project</code></li>
+<ol><li>Press <b>Windows + R</b>, type “<code>cmd</code>”, press Enter. Use a normal cmd window, <b>not</b> Run as administrator, which may not see network drives.</li>
+<li>Type “<code>net use</code>” and press Enter. Example result:<br><code>OK&nbsp; Z:&nbsp; \\FILESERVER\Data\Project</code></li>
 <li>Split the <b>Remote</b> path: <code>FILESERVER</code> is the server name, <code>Data</code> is the share name, <code>Project</code> is part of the subfolder.</li>
-<li>Find the IP with <code>ping -4 FILESERVER</code>. The number in square brackets, for example <code>[10.0.0.5]</code>, is the IP. It is usable even if ping says <i>Request timed out</i>. You can also try <code>nslookup FILESERVER</code>. If the Remote column already shows an IP, use it.</li></ol>
+<li>Find the IP with “<code>ping -4 FILESERVER</code>”. The number in square brackets, for example <code>[10.0.0.5]</code>, is the IP. It is usable even if ping says <i>Request timed out</i>. You can also try “<code>nslookup FILESERVER</code>”. If the Remote column already shows an IP, use it.</li></ol>
 <p>To copy <code>Z:\Drawings\Rev01</code>, enter:</p>
 <ul><li><b>PC IP / computer name:</b> <code>10.0.0.5,FILESERVER</code></li>
 <li><b>Share name:</b> <code>Data</code></li>
 <li><b>Subfolder:</b> <code>Project\Drawings\Rev01</code></li>
-<li><b>Account and Domain:</b> type <code>whoami</code>. If it shows <code>company\sam</code>, the Domain is <code>company</code> and the account is <code>sam</code>. The password is your work computer password.</li></ul>
+<li><b>Account and Domain:</b> type “<code>whoami</code>”. If it shows <code>company\sam</code>, the Domain is <code>company</code> and the account is <code>sam</code>. The password is your work computer password.</li></ul>
 <p><b>net use shows nothing:</b> open the shared folder in File Explorer and click the address bar to see a path like <code>\\server\share</code>.</p>
 <p><b>DFS paths</b> (like <code>\\company.local\...</code>): the app may not be able to connect. Right-click the folder, choose Properties and open the <b>DFS</b> tab to find the real server, or ask IT.</p>
 <p><b>Note:</b> the phone must be able to reach the company’s internal network (guest Wi-Fi usually cannot). Ask IT before copying company documents to a personal phone.</p>
@@ -75,7 +75,7 @@ nav button[aria-pressed=true]{background:var(--ac);color:var(--bg);font-weight:6
 <li>Try syncing again.</li></ol>
 <h3>Alternative: a separate account for syncing (personal PC)</h3>
 <ol><li>Open <code>cmd</code> with <b>Run as administrator</b>.</li>
-<li>Type <code>net user snapsync * /add</code>, then enter a password twice (nothing appears as you type).</li>
+<li>Type “<code>net user snapsync * /add</code>”, then enter a password twice (nothing appears as you type).</li>
 <li>Give <code>snapsync</code> <b>Read</b> access to the shared folder, both in <b>Sharing &gt; Advanced Sharing &gt; Permissions</b> and on the <b>Security</b> tab.</li>
 <li>In the app, enter the account <code>snapsync</code> and that password, and leave Domain empty.</li></ol>
 <p>On a work PC, ask IT instead of creating accounts yourself.</p>
@@ -92,10 +92,10 @@ nav button[aria-pressed=true]{background:var(--ac);color:var(--bg);font-weight:6
 <section id="huong-dan-smb"><h1>Hướng dẫn kết nối qua Wi-Fi (SMB)</h1>
 <p>Làm trên máy tính Windows 10 hoặc 11. Điện thoại và máy tính phải cùng mạng Wi-Fi/LAN.</p>
 <h2>1. Tìm IP và tên máy tính</h2>
-<ol><li>Nhấn phím <b>Windows + R</b>, gõ <code>cmd</code>, nhấn <b>Enter</b>.</li>
-<li>Gõ <code>ipconfig</code> rồi nhấn Enter.</li>
+<ol><li>Nhấn phím <b>Windows + R</b>, gõ “<code>cmd</code>”, nhấn <b>Enter</b>.</li>
+<li>Gõ “<code>ipconfig</code>” rồi nhấn Enter.</li>
 <li>Tìm mục <b>Wireless LAN adapter Wi-Fi</b> (dùng dây mạng thì tìm <b>Ethernet adapter</b>). Ghi lại số ở dòng <b>IPv4 Address</b>, ví dụ <code>192.168.1.10</code>. Không lấy số ở dòng Default Gateway.</li>
-<li>Gõ tiếp <code>hostname</code> rồi nhấn Enter. Dòng hiện ra là tên máy, ví dụ <code>DESKTOP-AB12CD</code>.</li>
+<li>Gõ tiếp “<code>hostname</code>” rồi nhấn Enter. Dòng hiện ra là tên máy, ví dụ <code>DESKTOP-AB12CD</code>.</li>
 <li>Trong app, ô <b>IP PC, tên máy</b> nhập cả hai, cách nhau dấu phẩy: <code>192.168.1.10,DESKTOP-AB12CD</code></li></ol>
 <p>IP có thể đổi sau khi khởi động lại router. Nếu không kết nối được, hãy kiểm tra lại IP. Một số mạng không nhận tên máy, khi đó IP là cách chắc chắn hơn.</p>
 <h2>2. Chia sẻ thư mục và lấy Tên thư mục share</h2>
@@ -113,20 +113,20 @@ nav button[aria-pressed=true]{background:var(--ac);color:var(--bg);font-weight:6
 <li>Muốn chép <code>D:\DuAn\BanVe\Rev01</code>: nhập <code>BanVe\Rev01</code></li></ul>
 <p>Mẹo: mở thư mục cần chép, bấm vào thanh địa chỉ, sao chép đường dẫn rồi bỏ phần đầu <code>D:\DuAn\</code>.</p>
 <h2>4. Tài khoản, mật khẩu, domain</h2>
-<ul><li><b>Tài khoản Windows:</b> trong cmd gõ <code>whoami</code>. Kết quả dạng <code>tenmay\ten</code>, chỉ nhập phần <code>ten</code>. Nếu dùng tài khoản Microsoft, xem mục <a href="#loi-dang-nhap">Lỗi đăng nhập</a>.</li>
+<ul><li><b>Tài khoản Windows:</b> trong cmd gõ “<code>whoami</code>”. Kết quả dạng <code>tenmay\ten</code>, chỉ nhập phần <code>ten</code>. Nếu dùng tài khoản Microsoft, xem mục <a href="#loi-dang-nhap">Lỗi đăng nhập</a>.</li>
 <li><b>Mật khẩu:</b> mật khẩu đăng nhập, không phải mã PIN.</li>
 <li><b>Domain:</b> máy cá nhân để trống. Máy công ty thì hỏi bộ phận IT.</li></ul>
 <h2 id="o-share-cong-ty">Ổ share chung của công ty (server)</h2>
 <p>Nếu file nằm trên ổ mạng như <code>Z:</code>, bạn cần địa chỉ của <b>server</b>, không phải IP máy tính của bạn.</p>
-<ol><li>Nhấn <b>Windows + R</b>, gõ <code>cmd</code>, nhấn Enter. Mở cmd thường, <b>không</b> chọn Run as administrator, vì có thể không thấy ổ mạng.</li>
-<li>Gõ <code>net use</code> rồi Enter. Ví dụ kết quả:<br><code>OK&nbsp; Z:&nbsp; \\FILESERVER\Data\DuAn</code></li>
+<ol><li>Nhấn <b>Windows + R</b>, gõ “<code>cmd</code>”, nhấn Enter. Mở cmd thường, <b>không</b> chọn Run as administrator, vì có thể không thấy ổ mạng.</li>
+<li>Gõ “<code>net use</code>” rồi Enter. Ví dụ kết quả:<br><code>OK&nbsp; Z:&nbsp; \\FILESERVER\Data\DuAn</code></li>
 <li>Tách đường dẫn ở cột <b>Remote</b>: <code>FILESERVER</code> là tên server, <code>Data</code> là tên share, <code>DuAn</code> là phần thư mục con.</li>
-<li>Tìm IP: gõ <code>ping -4 FILESERVER</code>. Số trong ngoặc vuông, ví dụ <code>[10.0.0.5]</code>, là IP. Ping báo <i>Request timed out</i> vẫn dùng được IP đó. Có thể thử thêm <code>nslookup FILESERVER</code>. Nếu cột Remote đã là số IP thì dùng luôn.</li></ol>
+<li>Tìm IP: gõ “<code>ping -4 FILESERVER</code>”. Số trong ngoặc vuông, ví dụ <code>[10.0.0.5]</code>, là IP. Ping báo <i>Request timed out</i> vẫn dùng được IP đó. Có thể thử thêm “<code>nslookup FILESERVER</code>”. Nếu cột Remote đã là số IP thì dùng luôn.</li></ol>
 <p>Muốn chép <code>Z:\BanVe\Rev01</code> thì nhập:</p>
 <ul><li><b>IP PC, tên máy:</b> <code>10.0.0.5,FILESERVER</code></li>
 <li><b>Tên thư mục share:</b> <code>Data</code></li>
 <li><b>Thư mục con:</b> <code>DuAn\BanVe\Rev01</code></li>
-<li><b>Tài khoản và Domain:</b> gõ <code>whoami</code>. Nếu ra <code>congty\nam</code> thì Domain là <code>congty</code>, Tài khoản là <code>nam</code>. Mật khẩu là mật khẩu đăng nhập máy công ty.</li></ul>
+<li><b>Tài khoản và Domain:</b> gõ “<code>whoami</code>”. Nếu ra <code>congty\nam</code> thì Domain là <code>congty</code>, Tài khoản là <code>nam</code>. Mật khẩu là mật khẩu đăng nhập máy công ty.</li></ul>
 <p><b>net use không hiện gì:</b> mở thư mục share trong File Explorer, bấm vào thanh địa chỉ để xem đường dẫn dạng <code>\\server\share</code>.</p>
 <p><b>Đường dẫn DFS</b> (dạng <code>\\congty.local\...</code>): app có thể không kết nối được. Bấm chuột phải thư mục, chọn Properties, mở thẻ <b>DFS</b> để xem server thật, hoặc hỏi IT.</p>
 <p><b>Lưu ý:</b> điện thoại phải vào được mạng nội bộ công ty (Wi-Fi khách thường không được). Hãy hỏi IT trước khi chép tài liệu công ty vào điện thoại cá nhân.</p>
@@ -144,7 +144,7 @@ nav button[aria-pressed=true]{background:var(--ac);color:var(--bg);font-weight:6
 <li>Thử đồng bộ lại.</li></ol>
 <h3>Cách khác: tạo tài khoản riêng để đồng bộ (máy cá nhân)</h3>
 <ol><li>Mở <code>cmd</code> bằng <b>Run as administrator</b>.</li>
-<li>Gõ <code>net user snapsync * /add</code>, rồi nhập mật khẩu hai lần (khi gõ không hiện ký tự).</li>
+<li>Gõ “<code>net user snapsync * /add</code>”, rồi nhập mật khẩu hai lần (khi gõ không hiện ký tự).</li>
 <li>Ở thư mục share, cấp quyền <b>Read</b> cho <code>snapsync</code> ở cả <b>Sharing &gt; Advanced Sharing &gt; Permissions</b> và thẻ <b>Security</b>.</li>
 <li>Trong app nhập Tài khoản <code>snapsync</code>, mật khẩu vừa đặt, Domain để trống.</li></ol>
 <p>Máy công ty: hãy nhờ IT, không tự tạo tài khoản.</p>
